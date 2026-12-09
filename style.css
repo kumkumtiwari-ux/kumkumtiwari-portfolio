@@ -1,0 +1,16 @@
+/* basic website design*/
+
+body{background-color:#0f172a;
+    color:white;font-family:arial,sans-serif;}
+/*header design*/
+header{background-color:#1e293b;text-align:center;padding:30px;}
+
+/*main heading*/
+h1{color:violet;font-size:35px;}
+
+/*section design*/
+
+section{background-color:#1e293b;padding:20px;margin:20px;
+       border-radius:10px;}
+/*section heading*/
+h2{color:violet}
