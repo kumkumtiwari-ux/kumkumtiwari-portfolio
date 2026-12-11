@@ -6,6 +6,6 @@ console.log("Hello! I am kumkum, an AI-ML student.");
 function welcomeUser() { alert("Thank you for visiting my portfolio!");}
 function changeText() 
 {
-  document.getElementByID("demo")
-    .innerHTML= "Hello! I'm kumkum, an AI-ML student.";
+  document.getElementByID("demo").innerHTML = 
+    "Hello! I'm kumkum, an AI-ML student.";
 }
